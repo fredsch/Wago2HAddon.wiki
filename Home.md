@@ -1,0 +1,1 @@
+Welcome to the Wiki of the "Wago2HAddon" integration for Home Assistant!
